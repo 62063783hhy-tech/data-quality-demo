@@ -1,0 +1,6 @@
+ticket_id,opened_date,category,priority,resolution_hours,reason
+T0016,2026-10-10,General,High,,Missing or negative resolution time
+T0027,2026-10-02,Technical,Medium,-3.5,Missing or negative resolution time
+T0038,2026-10-17,Unclassified,Low,7.3,Unknown category
+T0049,2026-10-11,Account,,4.5,Missing or invalid priority
+T0063,,Technical,High,12.9,Missing or invalid date
